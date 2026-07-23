@@ -1,0 +1,10 @@
+services:
+  db:
+    image: postgres:15
+    container_name: bookstore_db
+    environment:
+      POSTGRES_USER: user
+      POSTGRES_PASSWORD: password
+      POSTGRES_DB: bookstore_db
+    ports:
+      - "5432:5432"
